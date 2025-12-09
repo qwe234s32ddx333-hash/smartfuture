@@ -1,0 +1,185 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(135deg, rgba(4, 20, 13, 0.96), rgba(7, 31, 20, 0.9));
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(212, 180, 106, 0.18);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+
+header.scrolled {
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.26);
+  transform: translateZ(0);
+}
+
+.nav {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 14px clamp(14px, 3vw, 26px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(16px, 2vw, 28px);
+}
+
+.nav nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #f4ecd8;
+}
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), #0d7342);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(212, 180, 106, 0.26);
+}
+
+.logo-mark::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.25), transparent 45%);
+  mix-blend-mode: screen;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: clamp(10px, 1.6vw, 18px);
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+  color: var(--text);
+  transition: color var(--transition), background var(--transition), transform var(--transition);
+  position: relative;
+  white-space: nowrap;
+  letter-spacing: 0.15px;
+}
+
+nav a:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+  background: rgba(212,180,106,0.14);
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 6px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(212,180,106,0.2), rgba(212,180,106,0.7));
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--transition), opacity var(--transition);
+  opacity: 0;
+}
+
+nav a:hover::after,
+nav a.active::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.burger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(212,180,106,0.28);
+  background: linear-gradient(145deg, rgba(15,139,75,0.22), rgba(4,20,13,0.9));
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-direction: column;
+  cursor: pointer;
+  transition: border var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.burger span {
+  width: 22px;
+  height: 2px;
+  background: #f2f6f3;
+  border-radius: 999px;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.burger:hover { box-shadow: 0 12px 26px rgba(0,0,0,0.28); }
+
+.burger.active span:nth-child(1) { transform: translateY(4px) rotate(45deg); }
+.burger.active span:nth-child(2) { opacity: 0; }
+.burger.active span:nth-child(3) { transform: translateY(-4px) rotate(-45deg); }
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 20px;
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(4,20,13,0.96), rgba(7,31,20,0.9));
+  border-radius: 0 0 16px 16px;
+  border: 1px solid rgba(212,180,106,0.12);
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: max-height var(--transition), opacity var(--transition), padding var(--transition);
+}
+
+.mobile-menu.open {
+  max-height: 520px;
+  opacity: 1;
+  pointer-events: auto;
+  padding: 0 20px 18px;
+}
+
+.mobile-menu a {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  border: 1px solid rgba(212,180,106,0.12);
+}
+
+header .cta-btn {
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-size: 15px;
+  white-space: nowrap;
+  box-shadow: 0 12px 30px rgba(10, 92, 54, 0.32);
+}
+

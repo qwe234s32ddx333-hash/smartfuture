@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Future — сервисный центр</title>
+  <meta name="description" content="Премиальный сервисный центр Smart Future: ремонт смартфонов, ноутбуков и техники с гарантией.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a5c36'/%3E%3Cpath fill='%23fff' d='M16 22c0-4.5 3.5-8 8-8h16v6H24c-1.1 0-2 .9-2 2s.9 2 2 2h10c4.4 0 8 3.6 8 8s-3.6 8-8 8H16v-6h18c1.1 0 2-.9 2-2s-.9-2-2-2H24c-4.5 0-8-3.5-8-8Z'/%3E%3Cpath fill='%23000' d='M40 14h8v36h-8z' opacity='.7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/benefits.css">
+  <link rel="stylesheet" href="css/trust.css">
+  <link rel="stylesheet" href="css/additions.css">
+  <link rel="stylesheet" href="css/pricing.css">
+  <link rel="stylesheet" href="css/form.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Smart Future",
+    "description": "Премиальный сервисный центр: ремонт смартфонов, ноутбуков и электроники.",
+    "image": "https://example.com/logo.png",
+    "telephone": "+7-921-977-70-37",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Димитрова, 15",
+      "addressLocality": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "openingHours": "Mo-Su 09:00-21:00",
+    "url": "https://smartfuture.example.com",
+    "priceRange": "1500-15000",
+    "sameAs": [
+      "https://yandex.ru/maps/org/smart_future/"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "250"
+    },
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ремонт смартфонов",
+          "description": "Замена дисплеев, аккумуляторов, разъёмов, восстановление после влаги"
+        },
+        "price": "1500",
+        "priceCurrency": "RUB"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ремонт ноутбуков",
+          "description": "Диагностика, чистка, ремонт плат, замена клавиатур и SSD"
+        },
+        "price": "2500",
+        "priceCurrency": "RUB"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Шапка: логотип, навигация, кнопка заявки -->
+  <header id="top">
+    <div class="nav">
+      <a class="logo" href="#top">
+        <span class="logo-mark">SF</span>
+        <span>Smart Future</span>
+      </a>
+      <nav aria-label="Главное меню">
+        <ul>
+          <li><a href="#top" class="active">Главная</a></li>
+          <li><a href="#promos">Акции</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#trust">Доверие</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#pricing">Цены</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+      <button class="cta-btn" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
+        Оставить заявку
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#top">Главная</a>
+      <a href="#promos">Акции</a>
+      <a href="#services">Услуги</a>
+      <a href="#trust">Доверие</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#pricing">Цены</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: главный оффер и ключевые цифры -->
+    <section class="hero">
+      <div class="hero-left">
+        <span class="pill">Smart Future • сервис премиум-класса</span>
+
+        <div class="hero-flags">
+          <span class="hero-flag">ISO 9001 подход</span>
+          <span class="hero-flag ghost">9:00 — 21:00 без выходных</span>
+          <span class="hero-flag ghost">Курьер в день обращения</span>
+        </div>
+
+        <h1>Премиальный ремонт техники с прозрачной гарантией</h1>
+        <div class="hero-badge">Сертифицированный сервис • Оригинальные компоненты • Контроль качества</div>
+        <p class="lead">Смартфоны, ноутбуки, планшеты и электроника. Диагностика за 20 минут, работа по чек-листу и контроль качества как в лучших сетевых сервисах.</p>
+
+        <div class="hero-actions">
+          <button class="cta-btn" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Заявка онлайн</button>
+          <a class="ghost-btn" href="tel:+79219777037">Позвонить: +7 (921) 977-70-37</a>
+          <span class="hero-response">Ответ за 2 минуты • WhatsApp / Telegram</span>
+        </div>
+
+        <div class="hero-features">
+          <div class="hero-feature">Диагностика 20 минут</div>
+          <div class="hero-feature">Оригинальные запчасти</div>
+          <div class="hero-feature">12 мес. гарантия</div>
+          <div class="hero-feature">Отчёт с фото до/после</div>
+        </div>
+
+        <div class="hero-trust">
+          <div class="hero-score">
+            <strong>4.9</strong>
+            <small>Рейтинг по 250 отзывам</small>
+          </div>
+          <div class="trust-logos" aria-label="Площадки с отзывами">
+            <a class="trust-logo trust-yandex" href="https://yandex.ru/maps/" target="_blank" rel="noopener" aria-label="Яндекс Карты">
+              <span class="trust-icon">Я</span>
+              <span class="trust-name">Яндекс&nbsp;Карты</span>
+            </a>
+            <a class="trust-logo trust-2gis" href="https://2gis.ru/" target="_blank" rel="noopener" aria-label="2ГИС">
+              <span class="trust-icon">2</span>
+              <span class="trust-name">2ГИС</span>
+            </a>
+            <a class="trust-logo trust-vk" href="https://vk.com/" target="_blank" rel="noopener" aria-label="VK">
+              <span class="trust-icon">VK</span>
+              <span class="trust-name">VK</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-top">
+          <div class="hero-tag">Экспресс-ремонт сегодня</div>
+          <div class="hero-slot"><span class="pulse"></span>Свободно 3 слота</div>
+        </div>
+
+        <p class="hero-subtext">Инженеры с опытом в премиальных сервисах. Работаем чисто, с контролем запчастей и сроков.</p>
+
+        <div class="hero-checklist">
+          <div class="hero-check">Чек-лист из 18 пунктов</div>
+          <div class="hero-check">Видео приёмка и выдача</div>
+          <div class="hero-check">Статус заказа онлайн</div>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <strong><span class="count-up" data-count-to="20" data-suffix=" минут">20 минут</span></strong>
+            <small>Базовая диагностика</small>
+          </div>
+          <div class="stat">
+            <strong><span class="count-up" data-count-to="12" data-suffix=" мес.">12 мес.</span></strong>
+            <small>Гарантия на работы</small>
+          </div>
+          <div class="stat">
+            <strong><span class="count-up" data-count-to="1500" data-suffix="+">1500+</span></strong>
+            <small>Отремонтированных устройств</small>
+          </div>
+          <div class="stat">
+            <strong><span class="count-up" data-count-to="95" data-suffix="%">95%</span></strong>
+            <small>Ремонт в день обращения</small>
+          </div>
+        </div>
+
+        <div class="hero-card-footer">
+          <div>
+            <div class="hero-mini">Подпись инженера в акте</div>
+            <div class="hero-mini">Доставка курьером по городу</div>
+          </div>
+          <a class="ghost-btn ghost-light" href="#promos">Смотреть акции</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Акции и спецпредложения -->
+    <section class="section promo-section" id="promos">
+      <div class="promo-head">
+        <div>
+          <p class="promo-kicker">Выгодно сейчас</p>
+          <h2>Премиальные условия на ограниченное время</h2>
+          <p class="promo-lead">Фирменные запчасти, чек-лист приёмки и аккуратная выдача. Заберём курьером, вернём с гарантией.</p>
+        </div>
+        <div class="promo-badge">Осталось 7 слотов сегодня</div>
+      </div>
+
+      <div class="promo-grid reveal">
+        <article class="promo-card">
+          <div class="promo-card-top">
+            <span class="promo-chip">Смартфоны</span>
+            <span class="promo-save">экономия до 35%</span>
+          </div>
+          <h3>Бесплатное стекло при замене экрана</h3>
+          <p>Оригинальное стекло + поклейка без пузырей. Честная гарантия на работу.</p>
+          <ul class="promo-list">
+            <li>Диагностика 0 ₽</li>
+            <li>Установка за 40 минут</li>
+            <li>Фото до/после в акте</li>
+          </ul>
+          <div class="promo-footer">
+            <span class="promo-price">от 2 900 ₽</span>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Забронировать</button>
+          </div>
+        </article>
+
+        <article class="promo-card">
+          <div class="promo-card-top">
+            <span class="promo-chip">Ноутбуки</span>
+            <span class="promo-save">фикс 1 990 ₽</span>
+          </div>
+          <h3>Чистка + новая термопаста</h3>
+          <p>Разбор, чистка системы охлаждения и замена пасты. Температуры ниже на 10–20°C.</p>
+          <ul class="promo-list">
+            <li>Премиум-паста Arctic MX-4</li>
+            <li>Чек-лист 18 пунктов</li>
+            <li>Фото пыли в отчёте</li>
+          </ul>
+          <div class="promo-footer">
+            <span class="promo-price">1 990 ₽</span>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Записаться</button>
+          </div>
+        </article>
+
+        <article class="promo-card">
+          <div class="promo-card-top">
+            <span class="promo-chip">Новым клиентам</span>
+            <span class="promo-save">-10%</span>
+          </div>
+          <h3>Первая услуга со скидкой</h3>
+          <p>Любая работа: от замены аккумулятора до восстановления после влаги.</p>
+          <ul class="promo-list">
+            <li>Согласование сметы в мессенджере</li>
+            <li>Гарантия 12 мес.</li>
+            <li>Статус онлайн</li>
+          </ul>
+          <div class="promo-footer">
+            <span class="promo-price">-10% на работы</span>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Получить скидку</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Услуги: карточки основных направлений -->
+    <section class="section" id="services">
+      <div class="section-title services-head">
+        <div>
+          <p class="section-kicker">Ключевые направления</p>
+          <h2>Услуги премиального сервиса</h2>
+          <p>Высокая точность работ, контроль по чек-листу и гарантия 12 мес. Заберём курьером, вернём с отчётом и фото.</p>
+        </div>
+        <div class="services-meta">
+          <span class="pill">Диагностика 20 мин</span>
+          <span class="pill pill-ghost">Оригинальные компоненты</span>
+          <span class="pill pill-ghost">Статус онлайн</span>
+        </div>
+      </div>
+
+      <div class="services-grid reveal">
+        <article class="service-card accent">
+          <div class="service-top">
+            <div class="service-icon"><span class="icon icon-phone"></span></div>
+            <div class="service-tags">
+              <span class="service-chip primary">Хит</span>
+              <span class="service-chip">Экспресс</span>
+            </div>
+          </div>
+          <h3>Смартфоны</h3>
+          <p class="service-lead">Дисплеи, батареи, разъёмы, камеры, спасение после влаги. Работаем быстро и чисто.</p>
+          <ul class="service-list">
+            <li>Диагностика 0 ₽</li>
+            <li>Замена экрана до 1 часа</li>
+            <li>Клеим стекло без пузырей</li>
+          </ul>
+          <div class="service-footer">
+            <div class="service-note">от 2 900 ₽ • сегодня</div>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Оставить заявку</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <div class="service-icon"><span class="icon icon-laptop"></span></div>
+            <div class="service-tags">
+              <span class="service-chip">Платы</span>
+              <span class="service-chip">Охлаждение</span>
+            </div>
+          </div>
+          <h3>Ноутбуки</h3>
+          <p class="service-lead">Ремонт системных плат, замена клавиатур и SSD, чистка и термопрофиль.</p>
+          <ul class="service-list">
+            <li>Чистка + MX-4 — 1 990 ₽</li>
+            <li>Ремонт плат под микроскопом</li>
+            <li>Оптимизация шум/температура</li>
+          </ul>
+          <div class="service-footer">
+            <div class="service-note">от 3 500 ₽ • 1–2 дня</div>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Записаться</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <div class="service-icon"><span class="icon icon-watch"></span></div>
+            <div class="service-tags">
+              <span class="service-chip">Гаджеты</span>
+              <span class="service-chip">Акустика</span>
+            </div>
+          </div>
+          <h3>Часы, наушники, консоли</h3>
+          <p class="service-lead">Точная диагностика, замена модулей, чистка контактов и пайка под микроскопом.</p>
+          <ul class="service-list">
+            <li>Замена аккумуляторов</li>
+            <li>Чистка после влаги</li>
+            <li>Калибровка и тестирование</li>
+          </ul>
+          <div class="service-footer">
+            <div class="service-note">от 1 800 ₽ • 1 день</div>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Уточнить</button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <div class="service-icon"><span class="icon icon-shield"></span></div>
+            <div class="service-tags">
+              <span class="service-chip">Защита</span>
+              <span class="service-chip">Эстетика</span>
+            </div>
+          </div>
+          <h3>Защитные стёкла и плёнки</h3>
+          <p class="service-lead">Премиальные материалы и точное нанесение без пыли и пузырей.</p>
+          <ul class="service-list">
+            <li>Подбор под модель и кривизну</li>
+            <li>Установка 15 минут</li>
+            <li>Гарантия на нанесение</li>
+          </ul>
+          <div class="service-footer">
+            <div class="service-note">от 1 200 ₽ • 15 минут</div>
+            <button class="cta-btn ghost-light" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">Записаться</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Галерея до/после -->
+    <section class="section" id="gallery">
+      <div class="section-title gallery-head">
+        <div>
+          <p class="section-kicker">Реальные кейсы</p>
+          <h2>Примеры работ</h2>
+          <p>Показываем «до/после», сроки, использованные детали и итог по цене. Всё прозрачно и документально фиксируем.</p>
+        </div>
+        <div class="gallery-filters">
+          <span class="pill">Смартфоны</span>
+          <span class="pill pill-ghost">Ноутбуки</span>
+          <span class="pill pill-ghost">Гаджеты</span>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card reveal">
+          <div class="gallery-tag">Экспресс 2 часа</div>
+          <div class="gallery-comparison">
+            <div class="media-block before">До</div>
+            <div class="media-block after">После</div>
+          </div>
+          <div class="gallery-meta">
+            <div>
+              <h3>iPhone 14 Pro</h3>
+              <p>Замена дисплея + поклейка стекла. Оригинальные компоненты, тест True Tone.</p>
+            </div>
+            <div class="gallery-stats">
+              <span class="meta-chip">Цена: 19 500 ₽</span>
+              <span class="meta-chip">Гарантия 12 мес.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal">
+          <div class="gallery-tag">1 день</div>
+          <div class="gallery-comparison">
+            <div class="media-block before">До</div>
+            <div class="media-block after">После</div>
+          </div>
+          <div class="gallery-meta">
+            <div>
+              <h3>MacBook Air</h3>
+              <p>Ремонт корпуса и петель, полировка вмятин, проверка шлейфов. Сохранили оригинальные детали.</p>
+            </div>
+            <div class="gallery-stats">
+              <span class="meta-chip">Цена: 8 900 ₽</span>
+              <span class="meta-chip">Гарантия 6 мес.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal">
+          <div class="gallery-tag">Влага • 1.5 дня</div>
+          <div class="gallery-comparison">
+            <div class="media-block before">До</div>
+            <div class="media-block after">После</div>
+          </div>
+          <div class="gallery-meta">
+            <div>
+              <h3>iPad Air</h3>
+              <p>Полная чистка платы, восстановление цепей питания, замена АКБ. Фотоотчёт в заказ-наряде.</p>
+            </div>
+            <div class="gallery-stats">
+              <span class="meta-chip">Цена: 7 500 ₽</span>
+              <span class="meta-chip">Гарантия 12 мес.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card reveal">
+          <div class="gallery-tag">Курьер • 1 день</div>
+          <div class="gallery-comparison">
+            <div class="media-block before">До</div>
+            <div class="media-block after">После</div>
+          </div>
+          <div class="gallery-meta">
+            <div>
+              <h3>Apple Watch Series 7</h3>
+              <p>Замена стекла и отклейка дисплея, перекалибровка сенсора. Приём/выдача курьером.</p>
+            </div>
+            <div class="gallery-stats">
+              <span class="meta-chip">Цена: 6 200 ₽</span>
+              <span class="meta-chip">Гарантия 6 мес.</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Почему мы: преимущества сервиса -->
+    <section class="section" id="benefits">
+      <div class="section-title benefits-head">
+        <div>
+          <p class="section-kicker">Наш стандарт качества</p>
+          <h2>Почему Smart Future</h2>
+          <p>Работаем как премиальный сервис: чистота процессов, прозрачные сметы, контроль инженеров и забота о клиенте.</p>
+        </div>
+        <div class="benefits-meta">
+          <span class="pill">ISO-подход</span>
+          <span class="pill pill-ghost">Видео приёмки</span>
+          <span class="pill pill-ghost">Честная гарантия</span>
+        </div>
+      </div>
+      <div class="benefits-grid reveal">
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <div class="benefit-icon">🔍</div>
+            <span class="benefit-chip">Контроль</span>
+          </div>
+          <h3>Чек-лист 18 пунктов</h3>
+          <p>Фото и видео фиксация, приёмка и выдача по регламенту, прозрачный акт.</p>
+          <ul>
+            <li>Фотографии до/после</li>
+            <li>Статус онлайн</li>
+            <li>Согласование работ</li>
+          </ul>
+        </article>
+        <article class="benefit-card accent">
+          <div class="benefit-top">
+            <div class="benefit-icon">🛠️</div>
+            <span class="benefit-chip">Премиум</span>
+          </div>
+          <h3>Оригинальные компоненты</h3>
+          <p>Поставки от проверенных партнёров, тестируем каждую деталь перед установкой.</p>
+          <ul>
+            <li>12 мес. гарантия</li>
+            <li>Тесты после сборки</li>
+            <li>Сохранение влагозащиты</li>
+          </ul>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <div class="benefit-icon">⏱️</div>
+            <span class="benefit-chip">Сроки</span>
+          </div>
+          <h3>Экспресс и плановые ремонты</h3>
+          <p>Чёткие сроки: экспресс — от 40 минут, сложные — с точным SLA и уведомлениями.</p>
+          <ul>
+            <li>Экспресс-сервис в день обращения</li>
+            <li>SLA по сложным платам</li>
+            <li>Курьер по городу</li>
+          </ul>
+        </article>
+        <article class="benefit-card">
+          <div class="benefit-top">
+            <div class="benefit-icon">🤝</div>
+            <span class="benefit-chip">Сервис</span>
+          </div>
+          <h3>Забота и комфорт</h3>
+          <p>Зона ожидания, быстрый Wi‑Fi, напитки. Поддержка в чатах и пост-сервис.</p>
+          <ul>
+            <li>Консьерж в мессенджере</li>
+            <li>Рекомендации по уходу</li>
+            <li>Повторная диагностика 0 ₽</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Этапы работы -->
+    <section class="section" id="workflow">
+      <div class="section-title workflow-head">
+        <div>
+          <p class="section-kicker">Прозрачный процесс</p>
+          <h2>Как мы работаем</h2>
+          <p>От заявки до выдачи — фиксируем шаги, сроки и ответственных. Клиент всегда в курсе статуса.</p>
+        </div>
+        <div class="workflow-meta">
+          <span class="pill">Видеофиксация</span>
+          <span class="pill pill-ghost">SLA по срокам</span>
+          <span class="pill pill-ghost">Онлайн-статус</span>
+        </div>
+      </div>
+      <div class="workflow-grid">
+        <article class="flow-card reveal">
+          <div class="flow-top">
+            <span class="flow-step">01</span>
+            <span class="flow-time">5 мин</span>
+          </div>
+          <h3>Заявка</h3>
+          <p>Собираем симптомы, сразу предлагаем слоты и при необходимости курьера.</p>
+          <div class="flow-tags">
+            <span class="meta-chip">Мессенджеры</span>
+            <span class="meta-chip">Телефон</span>
+          </div>
+        </article>
+        <article class="flow-card reveal">
+          <div class="flow-top">
+            <span class="flow-step">02</span>
+            <span class="flow-time">20 мин</span>
+          </div>
+          <h3>Диагностика</h3>
+          <p>Бесплатно. Фото/видео фиксация состояния, первичный тест, расчёт сметы.</p>
+          <div class="flow-tags">
+            <span class="meta-chip">Чек-лист</span>
+            <span class="meta-chip">Фото до</span>
+          </div>
+        </article>
+        <article class="flow-card reveal">
+          <div class="flow-top">
+            <span class="flow-step">03</span>
+            <span class="flow-time">5 мин</span>
+          </div>
+          <h3>Согласование</h3>
+          <p>Подтверждаем запчасти, сроки, итоговую стоимость. Никаких скрытых работ.</p>
+          <div class="flow-tags">
+            <span class="meta-chip">Прозрачный прайс</span>
+            <span class="meta-chip">SLA</span>
+          </div>
+        </article>
+        <article class="flow-card reveal">
+          <div class="flow-top">
+            <span class="flow-step">04</span>
+            <span class="flow-time">от 40 мин</span>
+          </div>
+          <h3>Ремонт</h3>
+          <p>Работа по регламенту: антистатика, оригинальные детали, тесты после сборки.</p>
+          <div class="flow-tags">
+            <span class="meta-chip">Видео</span>
+            <span class="meta-chip">Фотоконтроль</span>
+          </div>
+        </article>
+        <article class="flow-card reveal">
+          <div class="flow-top">
+            <span class="flow-step">05</span>
+            <span class="flow-time">30 мин</span>
+          </div>
+          <h3>Тесты и выдача</h3>
+          <p>Финальный чек-лист, рекомендации по уходу, гарантия и фото «после» в акте.</p>
+          <div class="flow-tags">
+            <span class="meta-chip">Гарантия 12 мес.</span>
+            <span class="meta-chip">Доставка курьером</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Доверие и принципы -->
+    <section class="section" id="trust">
+      <div class="section-title trust-head">
+        <div>
+          <p class="section-kicker">Доверие и контроль</p>
+          <h2>Почему нам доверяют</h2>
+          <p>Прозрачные процессы, фиксированные условия и контроль качества на каждом шаге.</p>
+        </div>
+        <div class="trust-meta">
+          <span class="pill">4.9 / 250 отзывов</span>
+          <span class="pill pill-ghost">Видео приёмка</span>
+          <span class="pill pill-ghost">Гарантия 12 мес.</span>
+        </div>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card reveal">
+          <div class="trust-number">4.9/5</div>
+          <div class="trust-label">Средняя оценка</div>
+          <p>Живые отзывы с Яндекс Карт, 2ГИС и VK. Открываем их сразу на стойке.</p>
+          <div class="trust-chips">
+            <span class="meta-chip">250+ отзывов</span>
+            <span class="meta-chip">Публичные площадки</span>
+          </div>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-number">12 мес.</div>
+          <div class="trust-label">Гарантия</div>
+          <p>Фиксируем сроки и детали в заказ-наряде. Срочность не снижает гарантию.</p>
+          <div class="trust-chips">
+            <span class="meta-chip">Оригинальные детали</span>
+            <span class="meta-chip">Чек-лист тестов</span>
+          </div>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-number">Видео</div>
+          <div class="trust-label">Прозрачный процесс</div>
+          <p>Снимаем разбор/сборку, отправляем фото, согласуем любые допработы.</p>
+          <div class="trust-chips">
+            <span class="meta-chip">Фото до/после</span>
+            <span class="meta-chip">Статус онлайн</span>
+          </div>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-number">Курьер</div>
+          <div class="trust-label">Комфорт клиента</div>
+          <p>Заберём и вернём устройство. В офисе — напитки, Wi‑Fi, мониторинг процесса.</p>
+          <div class="trust-chips">
+            <span class="meta-chip">Доставка по городу</span>
+            <span class="meta-chip">Уютная зона</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="principles-box reveal">
+        <h3>Принципы работы</h3>
+        <div class="principles-list">
+          <div class="principle-item">
+            <strong>Согласование перед стартом</strong>
+            <p>Никаких скрытых услуг: стоимость и сроки фиксируем до ремонта.</p>
+          </div>
+          <div class="principle-item">
+            <strong>Чистая сборка</strong>
+            <p>Антистатика, контроль винтов и прокладок, аккуратная герметизация.</p>
+          </div>
+          <div class="principle-item">
+            <strong>Диагностика за 20 минут</strong>
+            <p>Быстро определяем причину и предлагаем варианты: восстановление или замена.</p>
+          </div>
+          <div class="principle-item">
+            <strong>Честный апгрейд</strong>
+            <p>Советуем только то, что даст прирост: батарея, охлаждение, накопитель.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-item">
+          <div class="about-image-placeholder"></div>
+          <h4>Наша мастерская</h4>
+          <p>Чистая зона ремонта с микроскопами, ESD-матами и проф. инструментом.</p>
+        </div>
+        <div class="about-item">
+          <div class="about-image-placeholder"></div>
+          <h4>Зона ожидания</h4>
+          <p>Уют, кофе, быстрый Wi‑Fi и возможность наблюдать за процессом.</p>
+        </div>
+        <div class="about-item">
+          <div class="about-image-placeholder"></div>
+          <h4>Наши инженеры</h4>
+          <p>Сертифицированные специалисты с опытом от 5 лет и портфолио кейсов.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы клиентов -->
+    <section class="section" id="reviews">
+      <div class="section-title reviews-head">
+        <div>
+          <p class="section-kicker">Голоса клиентов</p>
+          <h2>Отзывы</h2>
+          <p>Публикуем реальные кейсы с площадок и мессенджеров. Честно, без купюр.</p>
+        </div>
+        <div class="reviews-meta">
+          <span class="pill">Яндекс.Карты</span>
+          <span class="pill pill-ghost">2ГИС</span>
+          <span class="pill pill-ghost">VK</span>
+        </div>
+      </div>
+      <div class="reviews-slider">
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-author">
+              <div class="review-avatar">Анна К.</div>
+              <div class="review-rating">★★★★★</div>
+            </div>
+            <div class="review-date">15.03.2025</div>
+          </div>
+          <p>Починили MacBook за 3 часа: чисто, аккуратно, показали процесс по видео. Клавиатура как новая.</p>
+          <div class="review-device">MacBook Pro 2020</div>
+          <div class="review-tags">
+            <span class="meta-chip">Срок: 3 часа</span>
+            <span class="meta-chip">Видео процесс</span>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-author">
+              <div class="review-avatar">Михаил</div>
+              <div class="review-rating">★★★★★</div>
+            </div>
+            <div class="review-date">10.03.2025</div>
+          </div>
+          <p>iPhone после воды: чистка платы, замена разъёма. Всё согласовали по факту, работает идеально.</p>
+          <div class="review-device">iPhone 13 Pro</div>
+          <div class="review-tags">
+            <span class="meta-chip">Влага</span>
+            <span class="meta-chip">Согласование</span>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-author">
+              <div class="review-avatar">Екатерина</div>
+              <div class="review-rating">★★★★★</div>
+            </div>
+            <div class="review-date">02.03.2025</div>
+          </div>
+          <p>Экран на iPad + стекло в подарок. В срок, аккуратно, с рекомендациями по уходу.</p>
+          <div class="review-device">iPad Air</div>
+          <div class="review-tags">
+            <span class="meta-chip">Срок: 1 день</span>
+            <span class="meta-chip">Гарантия 12 мес.</span>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-links">
+        <a href="https://yandex.ru/maps/org/smart_future/" target="_blank" class="ghost-btn">Больше отзывов на Яндекс.Картах →</a>
+      </div>
+    </section>
+
+    <!-- Цены: ориентиры по категориям устройств -->
+    <section class="section" id="pricing">
+      <div class="section-title pricing-head">
+        <div>
+          <p class="section-kicker">Честные цены</p>
+          <h2>Цены и условия</h2>
+          <p>Фиксируем смету до начала работ. Премиальные детали, прозрачные сроки и гарантия.</p>
+        </div>
+        <div class="pricing-meta">
+          <span class="pill">Диагностика 0 ₽</span>
+          <span class="pill pill-ghost">Гарантия 12 мес.</span>
+          <span class="pill pill-ghost">Оплата после работы</span>
+        </div>
+      </div>
+      <div class="pricing">
+        <div class="price-item reveal accent">
+          <div class="price-top">
+            <h4>Замена дисплея (смартфон)</h4>
+            <span class="price-chip">Хит</span>
+          </div>
+          <div class="price">от 3 500 ₽</div>
+          <p>Оригинал или премиум-копия, точная калибровка, стекло без пузырей.</p>
+          <ul class="price-list">
+            <li>Срок: от 1 часа</li>
+            <li>Чек-лист тестов</li>
+            <li>Фото до/после</li>
+          </ul>
+        </div>
+        <div class="price-item reveal">
+          <div class="price-top">
+            <h4>Чистка ноутбука + термопаста</h4>
+            <span class="price-chip ghost">Фикс</span>
+          </div>
+          <div class="price">1 990 ₽</div>
+          <p>Разбор, чистка СО, премиум-паста, снижение температур на 10–20°C.</p>
+          <ul class="price-list">
+            <li>Срок: 2–3 часа</li>
+            <li>До/после температуры</li>
+            <li>Фото пыли в отчёте</li>
+          </ul>
+        </div>
+        <div class="price-item reveal">
+          <div class="price-top">
+            <h4>Замена аккумулятора</h4>
+            <span class="price-chip ghost">Оригинал</span>
+          </div>
+          <div class="price">от 2 500 ₽</div>
+          <p>Сертифицированные АКБ, восстановление влагозащиты, полный цикл тестов.</p>
+          <ul class="price-list">
+            <li>Срок: от 1 часа</li>
+            <li>Проверка ёмкости</li>
+            <li>Гарантия 12 мес.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Калькулятор стоимости -->
+    <section class="section" id="calculator">
+      <div class="section-title calc-head">
+        <div>
+          <p class="section-kicker">Премиальный калькулятор</p>
+          <h2>Рассчитайте ремонт за 4 шага</h2>
+          <p>Визуальный визард с подсветкой поломки, мгновенным расчётом и бронированием слота.</p>
+        </div>
+        <div class="calc-meta">
+          <span class="pill">Диагностика 0 ₽</span>
+          <span class="pill pill-ghost">Ответ 2–5 минут</span>
+          <span class="pill pill-ghost">Гарантия 12 мес.</span>
+        </div>
+      </div>
+
+      <div class="calc-shell">
+        <div class="calc-card glass" id="calcWizard">
+          <div class="calc-progress">
+            <div class="gear-track">
+              <span class="gear-step active" data-step="1">1</span>
+              <span class="gear-line"></span>
+              <span class="gear-step" data-step="2">2</span>
+              <span class="gear-line"></span>
+              <span class="gear-step" data-step="3">3</span>
+              <span class="gear-line"></span>
+              <span class="gear-step" data-step="4">4</span>
+            </div>
+            <div class="progress-label">Шаг <span id="calcProgressLabel">1</span> из 4</div>
+          </div>
+
+          <div class="calc-panels">
+            <!-- Шаг 1: устройство -->
+            <div class="calc-panel active" data-step="1">
+              <div class="panel-head">
+                <h3>Выберите устройство</h3>
+                <p>Иконки — это ваши устройства. Тапните, чтобы продолжить.</p>
+              </div>
+              <div class="option-grid">
+                <button type="button" class="option-card device-card" data-type="device" data-value="phone">
+                  <div class="option-icon">📱</div>
+                  <div class="option-title">Смартфон</div>
+                  <div class="option-note">iPhone, Galaxy и др.</div>
+                </button>
+                <button type="button" class="option-card device-card" data-type="device" data-value="laptop">
+                  <div class="option-icon">💻</div>
+                  <div class="option-title">Ноутбук</div>
+                  <div class="option-note">MacBook, ультрабуки</div>
+                </button>
+                <button type="button" class="option-card device-card" data-type="device" data-value="tablet">
+                  <div class="option-icon">📗</div>
+                  <div class="option-title">Планшет</div>
+                  <div class="option-note">iPad, Galaxy Tab</div>
+                </button>
+                <button type="button" class="option-card device-card" data-type="device" data-value="watch">
+                  <div class="option-icon">⌚</div>
+                  <div class="option-title">Часы</div>
+                  <div class="option-note">Apple Watch и др.</div>
+                </button>
+              </div>
+              <div class="pro-tip" id="calcTipDevice">Pro tip: выберите устройство — покажем зоны риска и примерные сроки.</div>
+            </div>
+
+            <!-- Шаг 2: проблема -->
+            <div class="calc-panel" data-step="2">
+              <div class="panel-head">
+                <h3>Что случилось?</h3>
+                <p>Можно выбрать несколько проблем — мы учтём всё в расчёте.</p>
+              </div>
+              <div class="option-grid issues-grid">
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="screen">
+                  <div class="option-icon"><span class="icon icon-screen"></span></div>
+                  <div class="option-title">Экран</div>
+                  <div class="option-note">Треснул, пятна, не откликается</div>
+                </button>
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="battery">
+                  <div class="option-icon"><span class="icon icon-battery"></span></div>
+                  <div class="option-title">Аккумулятор</div>
+                  <div class="option-note">Быстро садится, выключается</div>
+                </button>
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="water">
+                  <div class="option-icon"><span class="icon icon-water"></span></div>
+                  <div class="option-title">Влага</div>
+                  <div class="option-note">Попала вода, конденсат</div>
+                </button>
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="camera">
+                  <div class="option-icon"><span class="icon icon-camera"></span></div>
+                  <div class="option-title">Камера</div>
+                  <div class="option-note">Не фокусирует, пятна</div>
+                </button>
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="port">
+                  <div class="option-icon"><span class="icon icon-port"></span></div>
+                  <div class="option-title">Разъёмы</div>
+                  <div class="option-note">Не заряжается, плохой контакт</div>
+                </button>
+                <button type="button" class="option-card issue-card" data-type="issue" data-value="audio">
+                  <div class="option-icon"><span class="icon icon-audio"></span></div>
+                  <div class="option-title">Звук</div>
+                  <div class="option-note">Микрофон, динамик, шум</div>
+                </button>
+              </div>
+              <div class="pro-tip" id="calcTipIssue">Pro tip: при попадании влаги не сушите феном — принесите в течение 24 часов.</div>
+            </div>
+
+            <!-- Шаг 3: срочность и материалы -->
+            <div class="calc-panel" data-step="3">
+              <div class="panel-head">
+                <h3>Срочность и компоненты</h3>
+                <p>Выберите скорость ремонта и тип деталей.</p>
+              </div>
+              <div class="option-grid">
+                <button type="button" class="option-card urgency-card" data-type="urgency" data-value="standard">
+                  <div class="option-icon">⏳</div>
+                  <div class="option-title">Стандарт</div>
+                  <div class="option-note">До 1–3 дней</div>
+                </button>
+                <button type="button" class="option-card urgency-card" data-type="urgency" data-value="express">
+                  <div class="option-icon">⚡</div>
+                  <div class="option-title">Экспресс</div>
+                  <div class="option-note">От 3 часов</div>
+                </button>
+              </div>
+              <div class="analog-toggle">
+                <div class="analog-labels">
+                  <span>Детали: оригинал</span>
+                  <span id="analogSaving">Экономия 0%</span>
+                </div>
+                <label class="switch">
+                  <input type="checkbox" id="analogSwitch">
+                  <span class="slider"></span>
+                </label>
+                <span class="switch-note">Премиум-аналог с гарантией — экономия без потери качества.</span>
+              </div>
+            </div>
+
+            <!-- Шаг 4: результат -->
+            <div class="calc-panel" data-step="4">
+              <div class="panel-head">
+                <h3>Ориентир стоимости</h3>
+                <p>Цифры крутятся мягко, как спидометр. Итог — после диагностики 0 ₽.</p>
+              </div>
+              <div class="result-box glass">
+                <div class="result-amount">
+                  <div class="result-label">Итого</div>
+                  <div class="result-value" id="calcTotal">0 ₽</div>
+                  <div class="result-sub" id="calcSub">Запчасти: 0 ₽ • Работа: 0 ₽</div>
+                </div>
+                <div class="result-breakdown">
+                  <div class="break-item">
+                    <span>Запчасти</span>
+                    <strong id="calcParts">0 ₽</strong>
+                  </div>
+                  <div class="break-item">
+                    <span>Работа</span>
+                    <strong id="calcWork">0 ₽</strong>
+                  </div>
+                  <div class="break-item">
+                    <span>Ваша экономия</span>
+                    <strong id="calcSave">0 ₽</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="booking">
+                <div class="booking-head">Забронировать слот со скидкой 10%</div>
+                <form class="booking-form" id="slotForm">
+                  <label>Дата
+                    <input type="date" id="slotDate" required>
+                  </label>
+                  <label>Время
+                    <input type="time" id="slotTime" required>
+                  </label>
+                  <label>Имя
+                    <input type="text" id="slotName" placeholder="Ваше имя" required>
+                  </label>
+                  <label>Телефон
+                    <input type="tel" id="slotPhone" placeholder="+7 (___) ___-__-__" required>
+                  </label>
+                  <button type="submit" class="cta-btn">Забронировать</button>
+                </form>
+              </div>
+              <div class="pro-tip" id="calcTipResult">Pro tip: забронируйте экспресс-слот — мы зарезервируем инженера и детали.</div>
+            </div>
+          </div>
+
+          <div class="calc-nav">
+            <button type="button" class="ghost-btn" id="calcPrev">Назад</button>
+            <button type="button" class="cta-btn" id="calcNext">Далее</button>
+          </div>
+        </div>
+
+        <div class="calc-visual reveal">
+          <div class="visual-bg"></div>
+          <div class="visual-device" id="visualDevice">
+            <div class="viz-body"></div>
+            <div class="viz-issue viz-screen"></div>
+            <div class="viz-issue viz-battery"></div>
+            <div class="viz-issue viz-water"></div>
+            <div class="viz-issue viz-camera"></div>
+            <div class="viz-issue viz-port"></div>
+            <div class="viz-issue viz-audio"></div>
+          </div>
+          <div class="visual-tip" id="visualTip">Подсветим проблемную область после выбора.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Полезные советы -->
+    <section class="section" id="blog">
+      <div class="section-title blog-head">
+        <div>
+          <p class="section-kicker">Экспертиза</p>
+          <h2>Полезные советы</h2>
+          <p>Короткие подсказки от инженеров: как сохранить технику, снизить риски и понять, когда пора на сервис.</p>
+        </div>
+        <div class="blog-meta">
+          <span class="pill">Гид по воде</span>
+          <span class="pill pill-ghost">Автономность</span>
+          <span class="pill pill-ghost">Дисплеи</span>
+        </div>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card reveal">
+          <div class="blog-top">
+            <span class="blog-tag">Влага</span>
+            <span class="blog-time">3 мин чтения</span>
+          </div>
+          <h4>Телефон в воду: 5 шагов</h4>
+          <p>Выключите сразу, не сушите феном, не заряжайте. Принесите на диагностику в 24 часа — шанс спасти плату до 90%.</p>
+          <div class="blog-tags">
+            <span class="meta-chip">Чего не делать</span>
+            <span class="meta-chip">Сроки спасения</span>
+          </div>
+        </article>
+        <article class="blog-card reveal">
+          <div class="blog-top">
+            <span class="blog-tag">Автономность</span>
+            <span class="blog-time">4 мин</span>
+          </div>
+          <h4>Как продлить жизнь аккумулятора</h4>
+          <p>Держите 20–80%, чистите охлаждение раз в год, избегайте дешёвых ЗУ и нагрева. Проверяйте износ каждые 6 месяцев.</p>
+          <div class="blog-tags">
+            <span class="meta-chip">Профилактика</span>
+            <span class="meta-chip">Температуры</span>
+          </div>
+        </article>
+        <article class="blog-card reveal">
+          <div class="blog-top">
+            <span class="blog-tag">Дисплеи</span>
+            <span class="blog-time">2 мин</span>
+          </div>
+          <h4>Признаки скорой поломки экрана</h4>
+          <p>Мерцание, пятна, фантомные нажатия. Сделайте фото и приходите — чем раньше, тем дешевле ремонт.</p>
+          <div class="blog-tags">
+            <span class="meta-chip">Ранняя диагностика</span>
+            <span class="meta-chip">Экономия</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Частые вопросы -->
+    <section class="section" id="faq">
+      <div class="section-title faq-head">
+        <div>
+          <p class="section-kicker">FAQ</p>
+          <h2>Частые вопросы</h2>
+          <p>Коротко о сроках, гарантии, запчастях и процессах. Если не нашли ответ — напишите, ответим за 2–5 минут.</p>
+        </div>
+        <div class="faq-meta">
+          <span class="pill">Гарантия 12 мес.</span>
+          <span class="pill pill-ghost">Диагностика 0 ₽</span>
+          <span class="pill pill-ghost">Сроки — честно</span>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-question" type="button">Сколько времени занимает ремонт?</button>
+          <div class="faq-answer">Экран/АКБ — 1–2 часа. Чистка ноутбука — 2–3 часа. Платы/влага — 1–3 дня. Срок фиксируем после диагностики.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" type="button">Даете ли вы гарантию?</button>
+          <div class="faq-answer">Гарантия до 12 месяцев на работы и до 12 месяцев на оригинальные детали. Условия в заказ-наряде, срочность не снижает срок.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" type="button">Можно ли остаться и подождать?</button>
+          <div class="faq-answer">Да. Есть зона ожидания с Wi‑Fi и кофе. Видно процесс через стойку или получаете фото/видео.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" type="button">Запчасти — оригинал или аналог?</button>
+          <div class="faq-answer">Работаем с оригиналами и проверенными аналогами. Показываем комплект до установки, согласуем вариант с вами.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-question" type="button">Что если ремонт невозможен?</button>
+          <div class="faq-answer">Вернём устройство в исходном состоянии, диагностика остаётся 0 ₽. Предложим апгрейд или выкуп/утилизацию по желанию.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заявка и контакты: форма + адрес/карта -->
+    <section class="section" id="form">
+      <div class="section-title form-head">
+        <div>
+          <p class="section-kicker">Персональный консьерж</p>
+          <h2>Заявка на ремонт</h2>
+          <p>Оставьте контакт — инженер перезвонит за 10 минут, предложит варианты и зафиксирует слот.</p>
+        </div>
+        <div class="form-meta">
+          <span class="pill">Диагностика 0 ₽</span>
+          <span class="pill pill-ghost">Ответ 10 минут</span>
+          <span class="pill pill-ghost">Курьер по городу</span>
+        </div>
+      </div>
+      <div class="grid-2 form-shell">
+        <form class="form-card reveal" id="requestForm">
+          <div class="form-row">
+            <label>
+              Имя
+              <input type="text" name="name" placeholder="Ваше имя" required>
+            </label>
+            <label>
+              Телефон
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+            </label>
+          </div>
+          <label>
+            Устройство и проблема
+            <textarea name="problem" placeholder="Например: iPhone 12, не включается" required></textarea>
+          </label>
+          <ul class="form-usp">
+            <li>Бронирование слота и деталей</li>
+            <li>Оригинал или премиум-аналог — согласуем с вами</li>
+            <li>Фото/видео отчёт в заказ-наряде</li>
+          </ul>
+          <small>Нажимая «Отправить», вы соглашаетесь на обработку данных только для связи по заявке.</small>
+          <div class="hero-actions form-actions">
+            <button type="submit" class="cta-btn">Отправить</button>
+            <button type="button" class="ghost-btn" onclick="document.getElementById('contacts').scrollIntoView({behavior:'smooth'})">Как нас найти</button>
+          </div>
+        </form>
+
+        <div class="contact-card reveal" id="contacts">
+          <h3 class="contact-title">Контакты</h3>
+          <div class="contact-item">Телефон: <a class="contact-link" href="tel:+79219777037">+7 (921) 977-70-37</a></div>
+          <div class="contact-item">Адрес: <a class="contact-link" href="https://yandex.ru/maps/?text=%D0%BC.%20%D0%9A%D1%83%D0%BF%D1%87%D0%B8%D0%BD%D0%BE%2C%20%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%2C%2015" target="_blank" rel="noopener">м. Купчино, ул. Димитрова, 15</a></div>
+          <div class="contact-item">Часы: Пн-Вс, 9:00–21:00</div>
+          <div class="map">
+            <strong>Карта</strong>
+            <div class="map-embed placeholder-map">Карта доступна по ссылке</div>
+            <a class="ghost-btn map-button" href="https://yandex.ru/maps/?text=%D0%BC.%20%D0%9A%D1%83%D0%BF%D1%87%D0%B8%D0%BD%D0%BE%2C%20%D1%83%D0%BB.%20%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%2C%2015" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+          </div>
+          <div class="status-card">
+            <h4>Статус заказа</h4>
+            <p>Введите номер из квитанции, чтобы узнать готовность.</p>
+            <div class="status-row">
+              <input type="text" id="statusInput" placeholder="Например, SF-1042">
+              <button class="cta-btn" type="button" id="statusCheck">Проверить</button>
+            </div>
+            <div id="statusResult" class="status-result">Статус появится здесь.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер: подвал с кратким слоганом -->
+  <footer>
+    <div class="footer-wrap">
+      <div>Smart Future — сервисный центр • 2025</div>
+      <div>Экспресс-диагностика • Премиальный сервис</div>
+    </div>
+  </footer>
+
+  <!-- Онлайн-чат -->
+  <a class="chat-widget" href="https://t.me/share/url?url=https%3A%2F%2Fsmartfuture.example.com&text=Добрый%20день!%20Нужна%20консультация%20по%20ремонту." target="_blank" aria-label="Открыть чат в Telegram">Чат</a>
+
+  <!-- Попап со скидкой -->
+  <div class="popup" id="exitPopup" aria-hidden="true">
+    <div class="popup-content">
+      <button class="popup-close" aria-label="Закрыть">×</button>
+      <p class="popup-kicker">Уходите?</p>
+      <h3>Скидка 5% на первую диагностику</h3>
+      <p>Оставьте email, чтобы мы отправили промокод.</p>
+      <form id="popupForm">
+        <input type="email" name="popupEmail" placeholder="email@example.com" required>
+        <button type="submit" class="cta-btn">Получить скидку</button>
+      </form>
+      <small>Мы используем email только для отправки промокода.</small>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+

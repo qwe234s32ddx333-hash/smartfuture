@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="60%" stop-color="#0a5c36"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#lshadow)">
+    <rect x="10" y="10" width="28" height="16" rx="3" fill="url(#lg1)" stroke="#0a192f" stroke-width="1.4"/>
+    <rect x="13" y="13" width="22" height="10" rx="2" fill="#081018" stroke="#0a5c36" stroke-width="1"/>
+    <rect x="8" y="26" width="32" height="8" rx="2" fill="#0a192f" stroke="#d4af37" stroke-width="1.4"/>
+    <rect x="10" y="28" width="28" height="4" rx="1.5" fill="url(#lg1)" opacity="0.8"/>
+    <text x="24" y="20" fill="#0a5c36" font-family="monospace" font-size="6" text-anchor="middle">0101</text>
+    <animate attributeName="opacity" values="1;0.85;1" dur="1s" repeatCount="indefinite"/>
+  </g>
+  <filter id="lshadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0a192f" flood-opacity="0.45"/>
+  </filter>
+</svg>
+
